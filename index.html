@@ -18,22 +18,14 @@
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://oparthdigital.com/" />
 
-    <!-- Open Graph / Facebook / WhatsApp Meta Tags -->
+    <!-- Open Graph / WhatsApp Preview -->
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="Oparth Digital ✦" />
     <meta property="og:url" content="https://oparthdigital.com/" />
     <meta property="og:title" content="Oparth Digital ✦ — Your Online Growth Partner" />
     <meta property="og:description" content="Full-service digital marketing, SEO, website design, app development, and business growth agency dedicated to building high-converting digital ecosystems." />
-    <meta property="og:image" content="https://oparthdigital.com/logo.png" />
 
-    <!-- Twitter Meta Tags -->
-    <meta name="twitter:card" content="summary_large_image" />
-    <meta name="twitter:url" content="https://oparthdigital.com/" />
-    <meta name="twitter:title" content="Oparth Digital ✦ — Your Online Growth Partner" />
-    <meta name="twitter:description" content="Full-service digital marketing, SEO, website design, app development, and business growth agency." />
-    <meta name="twitter:image" content="https://oparthdigital.com/logo.png" />
-
-    <!-- Structured Data / JSON-LD for Google Rich Results -->
+    <!-- Structured Data / JSON-LD -->
     <script type="application/ld+json">
     {
       "@context": "https://schema.org",
@@ -56,42 +48,16 @@
           "name": "Paritosh Aman",
           "jobTitle": "Founder"
         }
-      ],
-      "hasOfferCatalog": {
-        "@type": "OfferCatalog",
-        "name": "Digital Marketing & Software Development Services",
-        "itemListElement": [
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Social Media Marketing (SMM)" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Search Engine Optimization (SEO & Local SEO)" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Website Design & Development" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Mobile & Web App Development" }
-          },
-          {
-            "@type": "Offer",
-            "itemOffered": { "@type": "Service", "name": "Paid Advertisements (Meta & Google Ads)" }
-          }
-        ]
-      }
+      ]
     }
     </script>
 
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@1&family=Playfair+Display:ital,wght@1,400;1,600&display=swap" rel="stylesheet" />
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=Instrument+Serif:ital@1&display=swap" rel="stylesheet" />
 
-    <!-- Tailwind CSS CDN for Instant Single-File Deployment -->
+    <!-- Tailwind CSS CDN -->
     <script src="https://cdn.tailwindcss.com"></script>
     <script>
       tailwind.config = {
@@ -100,7 +66,7 @@
           extend: {
             fontFamily: {
               sans: ['Plus Jakarta Sans', 'sans-serif'],
-              serif: ['Instrument Serif', 'Playfair Display', 'serif'],
+              serif: ['Instrument Serif', 'serif'],
             },
             colors: {
               brand: {
@@ -123,10 +89,17 @@
       .glow-bg {
         background: radial-gradient(circle at 50% 0%, rgba(99, 102, 241, 0.16) 0%, rgba(7, 7, 9, 0) 60%);
       }
-      .text-gradient {
-        background: linear-gradient(135deg, #ffffff 0%, #a5b4fc 100%);
-        -webkit-background-clip: text;
-        -webkit-text-fill-color: transparent;
+      /* Smooth Accordion */
+      .faq-content {
+        max-height: 0;
+        overflow: hidden;
+        transition: max-height 0.3s ease;
+      }
+      .faq-item.open .faq-content {
+        max-height: 220px;
+      }
+      .faq-item.open .faq-icon {
+        transform: rotate(45deg);
       }
     </style>
   </head>
@@ -134,26 +107,58 @@
   <body class="bg-[#070709] text-gray-100 antialiased selection:bg-brand-500 selection:text-white overflow-x-hidden font-sans">
 
     <!-- Navbar -->
-    <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#070709]/80 backdrop-blur-md">
+    <header class="fixed top-0 left-0 right-0 z-50 border-b border-white/10 bg-[#070709]/85 backdrop-blur-md">
       <div class="max-w-6xl mx-auto px-5 h-16 flex items-center justify-between">
-        <a href="#" class="text-lg font-bold tracking-tight flex items-center gap-1.5">
+        <a href="#home" class="text-lg font-bold tracking-tight flex items-center gap-1.5">
           <span>Oparth Digital</span>
           <span class="text-brand-400">✦</span>
         </a>
-        <nav class="hidden md:flex items-center gap-7 text-sm text-gray-300">
+
+        <!-- Desktop Navigation -->
+        <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
+          <a href="#home" class="hover:text-white transition">Home</a>
           <a href="#services" class="hover:text-white transition">Services</a>
+          <a href="#why-us" class="hover:text-white transition">Why Us</a>
           <a href="#process" class="hover:text-white transition">Process</a>
           <a href="#founder" class="hover:text-white transition">About</a>
-          <a href="#contact" class="hover:text-white transition">Contact</a>
+          <a href="#faq" class="hover:text-white transition">FAQ</a>
         </nav>
-        <a href="tel:+917667933664" class="px-4 py-2 rounded-full bg-white text-[#070709] text-xs sm:text-sm font-semibold hover:bg-gray-200 transition">
-          Call Now
-        </a>
+
+        <!-- Desktop CTA + Mobile Hamburger -->
+        <div class="flex items-center gap-3">
+          <a href="tel:+917667933664" class="hidden sm:inline-flex px-4 py-2 rounded-full bg-white text-[#070709] text-xs font-semibold hover:bg-gray-200 transition">
+            Call Now
+          </a>
+          <button id="menu-btn" aria-label="Toggle Menu" class="md:hidden p-2 rounded-lg border border-white/10 bg-white/5 text-gray-200 hover:bg-white/10 transition">
+            <svg id="icon-open" class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M4 6h16M4 12h16M4 18h16" />
+            </svg>
+            <svg id="icon-close" class="w-5 h-5 hidden" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M6 18L18 6M6 6l12 12" />
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <!-- Mobile Hamburger Dropdown Menu -->
+      <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-[#0b0b0f]/95 backdrop-blur-xl px-5 py-5 space-y-3">
+        <a href="#home" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Home</a>
+        <a href="#services" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Services</a>
+        <a href="#why-us" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Why Choose Us</a>
+        <a href="#process" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Our Process</a>
+        <a href="#founder" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Founder & About</a>
+        <a href="#faq" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">FAQ</a>
+        <a href="#contact" class="mobile-link block py-2 text-sm text-gray-200 hover:text-brand-400">Contact & Inquiry</a>
+
+        <div class="pt-3 grid grid-cols-2 gap-3">
+          <a href="tel:+917667933664" class="text-center py-2.5 rounded-full bg-white text-[#070709] text-xs font-semibold">Call Now</a>
+          <a href="https://wa.me/917667933664?text=Hi%20Paritosh%2C%20I%20want%20to%20inquire%20about%20Oparth%20Digital." target="_blank" rel="noopener noreferrer" class="text-center py-2.5 rounded-full bg-brand-500 text-white text-xs font-semibold">WhatsApp</a>
+        </div>
       </div>
     </header>
 
     <!-- Hero Section -->
-    <section class="relative pt-32 pb-20 md:pt-44 md:pb-28 px-5 glow-bg">
+    <section id="home" class="relative pt-32 pb-20 md:pt-44 md:pb-28 px-5 glow-bg">
       <div class="max-w-4xl mx-auto text-center">
         <div class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full border border-white/10 bg-white/5 text-xs text-gray-300 mb-6">
           <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse"></span>
@@ -180,7 +185,7 @@
       </div>
     </section>
 
-    <!-- Key Highlights Strip -->
+    <!-- Highlights Strip -->
     <section class="border-y border-white/10 bg-white/[0.015] py-8 px-5">
       <div class="max-w-6xl mx-auto grid grid-cols-2 md:grid-cols-4 gap-6 text-center">
         <div>
@@ -196,8 +201,8 @@
           <p class="text-xs sm:text-sm text-gray-400 mt-1">Measurable Growth</p>
         </div>
         <div>
-          <p class="text-2xl sm:text-3xl font-bold text-white">24/7 Support</p>
-          <p class="text-xs sm:text-sm text-gray-400 mt-1">Direct Founder Access</p>
+          <p class="text-2xl sm:text-3xl font-bold text-white">Direct</p>
+          <p class="text-xs sm:text-sm text-gray-400 mt-1">Founder-Led Support</p>
         </div>
       </div>
     </section>
@@ -216,49 +221,57 @@
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">01</div>
             <h3 class="text-xl font-bold mb-2">SEO & Local SEO</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Rank higher on Google Search and Maps with technical optimization, high-intent content, and local visibility strategies that bring organic leads.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Rank higher on Google Search and Maps with technical optimization, high-intent content, and local visibility strategies that bring organic leads.</p>
           </div>
-
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">02</div>
             <h3 class="text-xl font-bold mb-2">Social Media Marketing</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Build authority across Instagram, YouTube, and LinkedIn with data-backed content calendars, short-form reels, and consistent audience engagement.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Build authority across Instagram, YouTube, and LinkedIn with data-backed content calendars, short-form reels, and consistent audience engagement.</p>
           </div>
-
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">03</div>
             <h3 class="text-xl font-bold mb-2">Paid Ads (Meta & Google)</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Performance-driven ad campaigns engineered to lower acquisition costs, generate qualified inquiries, and maximize return on ad spend.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Performance-driven ad campaigns engineered to lower acquisition costs, generate qualified inquiries, and maximize return on ad spend.</p>
           </div>
-
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">04</div>
             <h3 class="text-xl font-bold mb-2">Website Design & Dev</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Lightning-fast, mobile-first landing pages and business websites built with clean UI/UX to convert visitors into paying customers.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Lightning-fast, mobile-first landing pages and business websites built with clean UI/UX to convert visitors into paying customers.</p>
           </div>
-
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">05</div>
             <h3 class="text-xl font-bold mb-2">Mobile & Web Apps</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Custom Android utility apps, web tools, and automated lead-capture workflows tailored to solve real business problems.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Custom Android utility apps, web tools, and automated lead-capture workflows tailored to solve real business problems.</p>
           </div>
-
           <div class="glass-card rounded-2xl p-7 hover:border-brand-500/40 transition">
             <div class="w-10 h-10 rounded-xl bg-brand-500/15 border border-brand-500/30 flex items-center justify-center text-brand-400 font-bold mb-5">06</div>
             <h3 class="text-xl font-bold mb-2">Brand Strategy & Copy</h3>
-            <p class="text-gray-400 text-sm leading-relaxed">
-              Sharp positioning, conversion copywriting, and minimalist visual systems that make your brand stand out in crowded markets.
-            </p>
+            <p class="text-gray-400 text-sm leading-relaxed">Sharp positioning, conversion copywriting, and minimalist visual systems that make your brand stand out in crowded markets.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section id="why-us" class="py-20 px-5 border-t border-white/10">
+      <div class="max-w-6xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-14">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Why Oparth Digital</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Built for speed, clarity, and <span class="font-serif italic font-normal text-brand-400">real leads</span></h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">No Vanity Metrics</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Likes don't pay bills. Every campaign and website is built around calls, WhatsApp inquiries, signups, and sales.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">Mobile-First Speed</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Most Indian customers browse on phones. We design ultra-fast, thumb-friendly interfaces that load instantly on any network.</p>
+          </div>
+          <div class="glass-card rounded-2xl p-6">
+            <h3 class="text-lg font-bold mb-2">Transparent Pricing</h3>
+            <p class="text-sm text-gray-400 leading-relaxed">Clear deliverables, honest timelines, and direct communication with the founder—no hidden agency retainers or fluff.</p>
           </div>
         </div>
       </div>
@@ -311,32 +324,94 @@
       </div>
     </section>
 
-    <!-- Contact / Inquiry Section -->
-    <section id="contact" class="py-20 md:py-28 px-5 border-t border-white/10 glow-bg">
-      <div class="max-w-3xl mx-auto text-center">
-        <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Let's Talk</p>
-        <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-5">
-          Ready to grow with <span class="font-serif italic font-normal text-brand-400">Oparth Digital</span>?
-        </h2>
-        <p class="text-gray-400 text-base sm:text-lg mb-10">
-          Reach out directly for a project inquiry, digital marketing consultation, or custom web & app development quote.
-        </p>
-
-        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 max-w-xl mx-auto">
-          <a href="tel:+917667933664" class="glass-card rounded-2xl p-6 hover:border-brand-500/50 transition text-left">
-            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Call / Inquiry</p>
-            <p class="text-lg font-bold text-white">+91 76679 33664</p>
-          </a>
-
-          <a href="mailto:paritosh10aman@gmail.com" class="glass-card rounded-2xl p-6 hover:border-brand-500/50 transition text-left">
-            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Email Us</p>
-            <p class="text-sm sm:text-base font-bold text-white break-all">paritosh10aman@gmail.com</p>
-          </a>
+    <!-- FAQ Section -->
+    <section id="faq" class="py-20 px-5 border-t border-white/10">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-12">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">FAQ</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight">Common Questions</h2>
         </div>
 
-        <div class="mt-8">
-          <a href="https://wa.me/917667933664?text=Hi%20Paritosh%2C%20I%20would%20like%20to%20inquire%20about%20Oparth%20Digital%20services." target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-8 py-3.5 rounded-full bg-white text-[#070709] font-semibold text-sm hover:bg-gray-200 transition">
-            Chat on WhatsApp →
+        <div class="space-y-4">
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">How do I get started with Oparth Digital?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Fill out the inquiry form below or message directly on WhatsApp at +91 76679 33664. We'll review your goal and share a clear action plan and quote.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">How long does it take to build a website?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Typically, a high-converting landing page takes about 3–5 days, while a multi-page business site or custom web tool takes 1–3 weeks depending on scope.</p>
+            </div>
+          </div>
+
+          <div class="faq-item glass-card rounded-2xl p-5 cursor-pointer">
+            <div class="flex items-center justify-between gap-4">
+              <h3 class="text-sm sm:text-base font-semibold">Do you work with local businesses outside Bihar?</h3>
+              <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
+            </div>
+            <div class="faq-content">
+              <p class="text-sm text-gray-400 pt-3">Yes—we work remotely with businesses, startups, and creators across India while also offering Local SEO focused on cities like Patna, Purnea, and nearby regions.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact / Direct WhatsApp Inquiry Section -->
+    <section id="contact" class="py-20 md:py-28 px-5 border-t border-white/10 glow-bg">
+      <div class="max-w-3xl mx-auto">
+        <div class="text-center mb-10">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Let's Talk</p>
+          <h2 class="text-3xl sm:text-5xl font-bold tracking-tight mb-4">
+            Ready to grow with <span class="font-serif italic font-normal text-brand-400">Oparth Digital</span>?
+          </h2>
+          <p class="text-gray-400 text-sm sm:text-base">Send your project details directly to WhatsApp or reach out via call/email.</p>
+        </div>
+
+        <form id="whatsapp-form" class="glass-card rounded-3xl p-6 sm:p-8 space-y-4 mb-8">
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">Your Name</label>
+              <input id="lead-name" type="text" required placeholder="e.g. Rahul Kumar" class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500" />
+            </div>
+            <div>
+              <label class="block text-xs text-gray-400 mb-1.5">Service Needed</label>
+              <select id="lead-service" class="w-full px-4 py-3 rounded-xl bg-[#111118] border border-white/10 text-sm text-white focus:outline-none focus:border-brand-500">
+                <option value="SEO & Local SEO">SEO & Local SEO</option>
+                <option value="Website Design & Development">Website Design & Development</option>
+                <option value="Social Media Marketing">Social Media Marketing</option>
+                <option value="Paid Ads (Meta / Google)">Paid Ads (Meta / Google)</option>
+                <option value="Mobile / Web App Development">Mobile / Web App Development</option>
+                <option value="Other / Consultation">Other / Consultation</option>
+              </select>
+            </div>
+          </div>
+          <div>
+            <label class="block text-xs text-gray-400 mb-1.5">Project Details</label>
+            <textarea id="lead-message" rows="3" placeholder="Tell us briefly about your business or goal..." class="w-full px-4 py-3 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500"></textarea>
+          </div>
+          <button type="submit" class="w-full py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/20">
+            Send Inquiry on WhatsApp →
+          </button>
+        </form>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <a href="tel:+917667933664" class="glass-card rounded-2xl p-5 hover:border-brand-500/50 transition text-center sm:text-left">
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Call / Inquiry</p>
+            <p class="text-base font-bold text-white">+91 76679 33664</p>
+          </a>
+          <a href="mailto:paritosh10aman@gmail.com" class="glass-card rounded-2xl p-5 hover:border-brand-500/50 transition text-center sm:text-left">
+            <p class="text-xs text-gray-400 uppercase tracking-wider mb-1">Email Us</p>
+            <p class="text-sm sm:text-base font-bold text-white break-all">paritosh10aman@gmail.com</p>
           </a>
         </div>
       </div>
@@ -349,6 +424,53 @@
         <p>Founded by <span class="text-gray-300">Paritosh Aman</span> · Bihar, India</p>
       </div>
     </footer>
+
+    <!-- Floating WhatsApp Button -->
+    <a href="https://wa.me/917667933664?text=Hi%20Paritosh%2C%20I%20would%20like%20to%20inquire%20about%20Oparth%20Digital." target="_blank" rel="noopener noreferrer" aria-label="Chat on WhatsApp" class="fixed bottom-5 right-5 z-40 px-4 py-3 rounded-full bg-emerald-500 hover:bg-emerald-600 text-white text-xs font-bold shadow-lg shadow-emerald-500/30 transition flex items-center gap-2">
+      <span>WhatsApp</span>
+    </a>
+
+    <!-- Interactive JavaScript -->
+    <script>
+      // Hamburger Menu Toggle
+      const menuBtn = document.getElementById('menu-btn');
+      const mobileMenu = document.getElementById('mobile-menu');
+      const iconOpen = document.getElementById('icon-open');
+      const iconClose = document.getElementById('icon-close');
+
+      menuBtn.addEventListener('click', () => {
+        const isOpen = !mobileMenu.classList.contains('hidden');
+        mobileMenu.classList.toggle('hidden');
+        iconOpen.classList.toggle('hidden', !isOpen);
+        iconClose.classList.toggle('hidden', isOpen);
+      });
+
+      document.querySelectorAll('.mobile-link').forEach(link => {
+        link.addEventListener('click', () => {
+          mobileMenu.classList.add('hidden');
+          iconOpen.classList.remove('hidden');
+          iconClose.classList.add('hidden');
+        });
+      });
+
+      // FAQ Accordion
+      document.querySelectorAll('.faq-item').forEach(item => {
+        item.addEventListener('click', () => {
+          item.classList.toggle('open');
+        });
+      });
+
+      // WhatsApp Lead Form
+      document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const name = document.getElementById('lead-name').value.trim();
+        const service = document.getElementById('lead-service').value;
+        const message = document.getElementById('lead-message').value.trim();
+        const text = `Hi Paritosh, I'm ${name}. I'm interested in *${service}*.${message ? ' Details: ' + message : ''}`;
+        const url = `https://wa.me/917667933664?text=${encodeURIComponent(text)}`;
+        window.open(url, '_blank');
+      });
+    </script>
 
   </body>
 </html>
