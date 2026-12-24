@@ -12,8 +12,8 @@
     <!-- Primary Search Engine SEO Meta Tags -->
     <title>Oparth Digital ✦ — Your Online Growth Partner | Digital Marketing & App Development</title>
     <meta name="title" content="Oparth Digital ✦ — Your Online Growth Partner" />
-    <meta name="description" content="Oparth Digital is a full-service digital marketing, SEO, website design, app development & brand growth agency founded by Paritosh Aman for businesses, startups, creators & enterprises." />
-    <meta name="keywords" content="Oparth Digital, Paritosh Aman, digital marketing agency, SEO optimization, Local SEO, website design, mobile app development, social media marketing, SMM, organic growth partner, Bihar digital marketing, India digital agency" />
+    <meta name="description" content="Oparth Digital is a full-service digital marketing, SEO, website design, app development & brand growth agency founded by Paritosh Aman. Try our free Local SEO Scorecard & Ad ROI Calculator." />
+    <meta name="keywords" content="Oparth Digital, Paritosh Aman, digital marketing agency, SEO optimization, Local SEO, free SEO audit tool, ad ROI calculator, website design, mobile app development, social media marketing, Bihar digital marketing" />
     <meta name="author" content="Paritosh Aman — Oparth Digital" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
     <link rel="canonical" href="https://oparthdigital.com/" />
@@ -23,7 +23,7 @@
     <meta property="og:site_name" content="Oparth Digital ✦" />
     <meta property="og:url" content="https://oparthdigital.com/" />
     <meta property="og:title" content="Oparth Digital ✦ — Your Online Growth Partner" />
-    <meta property="og:description" content="Full-service digital marketing, SEO, website design, app development, and business growth agency dedicated to building high-converting digital ecosystems." />
+    <meta property="og:description" content="Full-service digital marketing, SEO, website design, app development & business growth agency. Test your business with our free Local SEO Scorecard & ROI Calculator." />
 
     <!-- Structured Data / JSON-LD -->
     <script type="application/ld+json">
@@ -101,6 +101,10 @@
       .faq-item.open .faq-icon {
         transform: rotate(45deg);
       }
+      /* Custom Range Slider */
+      input[type="range"] {
+        accent-color: #6366f1;
+      }
     </style>
   </head>
 
@@ -118,6 +122,7 @@
         <nav class="hidden md:flex items-center gap-6 text-sm text-gray-300">
           <a href="#home" class="hover:text-white transition">Home</a>
           <a href="#services" class="hover:text-white transition">Services</a>
+          <a href="#free-tools" class="text-brand-400 hover:text-white transition font-medium">Free Tools</a>
           <a href="#why-us" class="hover:text-white transition">Why Us</a>
           <a href="#process" class="hover:text-white transition">Process</a>
           <a href="#founder" class="hover:text-white transition">About</a>
@@ -144,6 +149,7 @@
       <div id="mobile-menu" class="hidden md:hidden border-t border-white/10 bg-[#0b0b0f]/95 backdrop-blur-xl px-5 py-5 space-y-3">
         <a href="#home" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Home</a>
         <a href="#services" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Services</a>
+        <a href="#free-tools" class="mobile-link block py-2 text-sm text-brand-400 font-semibold border-b border-white/5 hover:text-white">Free Growth Tools ✦</a>
         <a href="#why-us" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Why Choose Us</a>
         <a href="#process" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Our Process</a>
         <a href="#founder" class="mobile-link block py-2 text-sm text-gray-200 border-b border-white/5 hover:text-brand-400">Founder & About</a>
@@ -175,8 +181,8 @@
         </p>
 
         <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a href="#contact" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/25">
-            Start a Project
+          <a href="#free-tools" class="w-full sm:w-auto px-7 py-3.5 rounded-full bg-brand-500 hover:bg-brand-600 text-white font-semibold text-sm transition shadow-lg shadow-brand-500/25">
+            Try Free Growth Tools
           </a>
           <a href="tel:+917667933664" class="w-full sm:w-auto px-7 py-3.5 rounded-full border border-white/15 bg-white/5 hover:bg-white/10 text-gray-100 font-semibold text-sm transition">
             +91 76679 33664
@@ -203,6 +209,153 @@
         <div>
           <p class="text-2xl sm:text-3xl font-bold text-white">Direct</p>
           <p class="text-xs sm:text-sm text-gray-400 mt-1">Founder-Led Support</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Free Interactive Tools Section -->
+    <section id="free-tools" class="py-20 md:py-28 px-5 border-b border-white/10 bg-white/[0.01]">
+      <div class="max-w-4xl mx-auto">
+        <div class="text-center max-w-2xl mx-auto mb-10">
+          <p class="text-xs uppercase tracking-widest text-brand-400 font-semibold mb-3">Free Agency Tools</p>
+          <h2 class="text-3xl sm:text-4xl font-bold tracking-tight mb-3">
+            Audit your growth in <span class="font-serif italic font-normal text-brand-400">seconds</span>
+          </h2>
+          <p class="text-sm sm:text-base text-gray-400">Use our free self-audit scorecard or estimate your paid ad returns before spending a single rupee.</p>
+        </div>
+
+        <!-- Tool Switcher Tabs -->
+        <div class="flex justify-center mb-8">
+          <div class="inline-flex p-1 rounded-full border border-white/10 bg-white/5">
+            <button id="tab-seo" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold bg-brand-500 text-white transition">
+              Local SEO Scorecard
+            </button>
+            <button id="tab-roi" class="tool-tab px-5 py-2 rounded-full text-xs sm:text-sm font-semibold text-gray-300 hover:text-white transition">
+              Ad ROI Calculator
+            </button>
+          </div>
+        </div>
+
+        <!-- Tool 1: Local SEO Scorecard -->
+        <div id="panel-seo" class="glass-card rounded-3xl p-6 sm:p-9">
+          <div class="mb-6">
+            <label class="block text-xs text-gray-400 mb-1.5">Your Business Name (optional)</label>
+            <input id="seo-biz-name" type="text" placeholder="e.g. Royal Coaching Patna" class="w-full sm:max-w-sm px-4 py-2.5 rounded-xl bg-white/5 border border-white/10 text-sm text-white placeholder-gray-500 focus:outline-none focus:border-brand-500" />
+          </div>
+
+          <p class="text-xs uppercase tracking-wider text-gray-400 font-semibold mb-4">Check everything your business currently has:</p>
+
+          <div class="grid grid-cols-1 sm:grid-cols-2 gap-3 mb-8">
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Verified Google Business Profile (Maps)</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">20+ recent positive Google Reviews</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Fast, mobile-friendly website</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="15" />
+              <span class="text-sm text-gray-200">Clear Call & WhatsApp inquiry buttons</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Page titles optimized for local city keywords</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Weekly Instagram Reels / YouTube Shorts</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Active Meta or Google Ads campaign</span>
+            </label>
+            <label class="flex items-start gap-3 p-3.5 rounded-xl border border-white/10 bg-white/[0.02] cursor-pointer hover:border-brand-500/40 transition">
+              <input type="checkbox" class="seo-check mt-0.5 w-4 h-4 accent-indigo-500" value="10" />
+              <span class="text-sm text-gray-200">Lead tracking / monthly performance reports</span>
+            </label>
+          </div>
+
+          <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] flex flex-col sm:flex-row items-center justify-between gap-6">
+            <div class="text-center sm:text-left">
+              <p class="text-xs uppercase tracking-wider text-gray-400">Your Digital Score</p>
+              <div class="flex items-baseline justify-center sm:justify-start gap-1 mt-1">
+                <span id="seo-score-num" class="text-4xl sm:text-5xl font-extrabold text-brand-400">0</span>
+                <span class="text-gray-500 text-lg font-bold">/ 100</span>
+              </div>
+              <p id="seo-score-verdict" class="text-sm text-gray-300 mt-1">Check the items above to see where you're losing leads.</p>
+            </div>
+            <button id="seo-wa-btn" type="button" class="w-full sm:w-auto px-6 py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition whitespace-nowrap">
+              Fix Gaps on WhatsApp →
+            </button>
+          </div>
+        </div>
+
+        <!-- Tool 2: Ad Spend & ROI Calculator -->
+        <div id="panel-roi" class="hidden glass-card rounded-3xl p-6 sm:p-9">
+          <div class="grid grid-cols-1 md:grid-cols-2 gap-8 items-center">
+            <div class="space-y-6">
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Monthly Ad Budget</label>
+                  <span class="font-bold text-white">₹<span id="roi-budget-val">15,000</span></span>
+                </div>
+                <input id="roi-budget" type="range" min="5000" max="100000" step="5000" value="15000" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Estimated Cost Per Lead (CPL)</label>
+                  <span class="font-bold text-white">₹<span id="roi-cpl-val">150</span></span>
+                </div>
+                <input id="roi-cpl" type="range" min="50" max="1000" step="25" value="150" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Avg. Value Per Customer</label>
+                  <span class="font-bold text-white">₹<span id="roi-price-val">2,000</span></span>
+                </div>
+                <input id="roi-price" type="range" min="500" max="25000" step="500" value="2000" class="w-full" />
+              </div>
+
+              <div>
+                <div class="flex justify-between text-sm mb-2">
+                  <label class="text-gray-300">Lead-to-Sale Conversion Rate</label>
+                  <span class="font-bold text-white"><span id="roi-conv-val">20</span>%</span>
+                </div>
+                <input id="roi-conv" type="range" min="5" max="50" step="5" value="20" class="w-full" />
+              </div>
+            </div>
+
+            <div class="p-6 rounded-2xl border border-white/10 bg-[#0b0b0f] space-y-5">
+              <div class="grid grid-cols-2 gap-4 text-center">
+                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+                  <p class="text-xs text-gray-400">Est. Monthly Leads</p>
+                  <p id="roi-leads-out" class="text-2xl font-bold text-white mt-1">100</p>
+                </div>
+                <div class="p-3 rounded-xl bg-white/[0.03] border border-white/5">
+                  <p class="text-xs text-gray-400">Est. New Customers</p>
+                  <p id="roi-sales-out" class="text-2xl font-bold text-white mt-1">20</p>
+                </div>
+              </div>
+
+              <div class="text-center p-4 rounded-xl bg-brand-500/10 border border-brand-500/30">
+                <p class="text-xs uppercase tracking-wider text-brand-400 font-semibold">Projected Monthly Revenue</p>
+                <p id="roi-rev-out" class="text-3xl sm:text-4xl font-extrabold text-white mt-1">₹40,000</p>
+                <p class="text-xs text-gray-400 mt-1">Approx. <span id="roi-roas-out" class="text-emerald-400 font-semibold">2.7x</span> return on ad spend (estimate)</p>
+              </div>
+
+              <button id="roi-wa-btn" type="button" class="w-full py-3.5 rounded-full bg-white text-[#070709] hover:bg-gray-200 font-semibold text-sm transition">
+                Discuss This Ad Plan →
+              </button>
+              <p class="text-[11px] text-gray-500 text-center">Projections are rough estimates and vary by niche, offer, and location.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -339,7 +492,7 @@
               <span class="faq-icon text-xl text-brand-400 transition-transform duration-200">+</span>
             </div>
             <div class="faq-content">
-              <p class="text-sm text-gray-400 pt-3">Fill out the inquiry form below or message directly on WhatsApp at +91 76679 33664. We'll review your goal and share a clear action plan and quote.</p>
+              <p class="text-sm text-gray-400 pt-3">Try our free scorecard above, fill out the inquiry form below, or message directly on WhatsApp at +91 76679 33664.</p>
             </div>
           </div>
 
@@ -460,6 +613,101 @@
         });
       });
 
+      // Free Tools Tab Switcher
+      const tabSeo = document.getElementById('tab-seo');
+      const tabRoi = document.getElementById('tab-roi');
+      const panelSeo = document.getElementById('panel-seo');
+      const panelRoi = document.getElementById('panel-roi');
+
+      function switchTab(activeTab) {
+        if (activeTab === 'seo') {
+          tabSeo.classList.add('bg-brand-500', 'text-white');
+          tabSeo.classList.remove('text-gray-300');
+          tabRoi.classList.remove('bg-brand-500', 'text-white');
+          tabRoi.classList.add('text-gray-300');
+          panelSeo.classList.remove('hidden');
+          panelRoi.classList.add('hidden');
+        } else {
+          tabRoi.classList.add('bg-brand-500', 'text-white');
+          tabRoi.classList.remove('text-gray-300');
+          tabSeo.classList.remove('bg-brand-500', 'text-white');
+          tabSeo.classList.add('text-gray-300');
+          panelRoi.classList.remove('hidden');
+          panelSeo.classList.add('hidden');
+        }
+      }
+      tabSeo.addEventListener('click', () => switchTab('seo'));
+      tabRoi.addEventListener('click', () => switchTab('roi'));
+
+      // Tool 1: Local SEO Scorecard Logic
+      const seoChecks = document.querySelectorAll('.seo-check');
+      const seoScoreNum = document.getElementById('seo-score-num');
+      const seoVerdict = document.getElementById('seo-score-verdict');
+
+      function updateSeoScore() {
+        let total = 0;
+        seoChecks.forEach(cb => { if (cb.checked) total += parseInt(cb.value, 10); });
+        seoScoreNum.textContent = total;
+        if (total === 0) {
+          seoVerdict.textContent = "Check the items above to see where you're losing leads.";
+        } else if (total < 40) {
+          seoVerdict.textContent = "Critical gap: local competitors are likely capturing most of your searches.";
+        } else if (total < 75) {
+          seoVerdict.textContent = "Good base, but a few targeted fixes can bring noticeably more calls.";
+        } else {
+          seoVerdict.textContent = "Strong setup! Focus on scaling paid ads and conversion optimization.";
+        }
+      }
+      seoChecks.forEach(cb => cb.addEventListener('change', updateSeoScore));
+
+      document.getElementById('seo-wa-btn').addEventListener('click', () => {
+        const biz = document.getElementById('seo-biz-name').value.trim();
+        const score = seoScoreNum.textContent;
+        const msg = `Hi Paritosh, I scored ${score}/100 on the Oparth Digital Local SEO Scorecard${biz ? ' for ' + biz : ''}. Can you help me fix the gaps?`;
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+
+      // Tool 2: Ad ROI Calculator Logic
+      const roiBudget = document.getElementById('roi-budget');
+      const roiCpl = document.getElementById('roi-cpl');
+      const roiPrice = document.getElementById('roi-price');
+      const roiConv = document.getElementById('roi-conv');
+
+      function formatINR(num) {
+        return Math.round(num).toLocaleString('en-IN');
+      }
+
+      function updateRoi() {
+        const budget = parseInt(roiBudget.value, 10);
+        const cpl = parseInt(roiCpl.value, 10);
+        const price = parseInt(roiPrice.value, 10);
+        const conv = parseInt(roiConv.value, 10);
+
+        document.getElementById('roi-budget-val').textContent = formatINR(budget);
+        document.getElementById('roi-cpl-val').textContent = formatINR(cpl);
+        document.getElementById('roi-price-val').textContent = formatINR(price);
+        document.getElementById('roi-conv-val').textContent = conv;
+
+        const leads = Math.floor(budget / cpl);
+        const sales = Math.floor(leads * (conv / 100));
+        const rev = sales * price;
+        const roas = budget > 0 ? (rev / budget).toFixed(1) : '0.0';
+
+        document.getElementById('roi-leads-out').textContent = formatINR(leads);
+        document.getElementById('roi-sales-out').textContent = formatINR(sales);
+        document.getElementById('roi-rev-out').textContent = '₹' + formatINR(rev);
+        document.getElementById('roi-roas-out').textContent = roas + 'x';
+      }
+      [roiBudget, roiCpl, roiPrice, roiConv].forEach(el => el.addEventListener('input', updateRoi));
+      updateRoi();
+
+      document.getElementById('roi-wa-btn').addEventListener('click', () => {
+        const budget = formatINR(parseInt(roiBudget.value, 10));
+        const rev = document.getElementById('roi-rev-out').textContent;
+        const msg = `Hi Paritosh, I used the Oparth Digital Ad ROI Calculator (Budget: ₹${budget}/mo, Est. Revenue: ${rev}). I'd like to discuss an ad strategy.`;
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(msg)}`, '_blank');
+      });
+
       // WhatsApp Lead Form
       document.getElementById('whatsapp-form').addEventListener('submit', (e) => {
         e.preventDefault();
@@ -467,8 +715,7 @@
         const service = document.getElementById('lead-service').value;
         const message = document.getElementById('lead-message').value.trim();
         const text = `Hi Paritosh, I'm ${name}. I'm interested in *${service}*.${message ? ' Details: ' + message : ''}`;
-        const url = `https://wa.me/917667933664?text=${encodeURIComponent(text)}`;
-        window.open(url, '_blank');
+        window.open(`https://wa.me/917667933664?text=${encodeURIComponent(text)}`, '_blank');
       });
     </script>
 
